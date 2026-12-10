@@ -2,13 +2,25 @@
   "name": "myplans",
   "displayName": "MyPlans",
   "description": "Personal plans and daily tasks manager from YAML files",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "publisher": "phpshift",
   "engines": {
     "vscode": "^1.85.0"
   },
   "categories": [
     "Other"
+  ],
+  "keywords": [
+    "todo",
+    "tasks",
+    "task manager",
+    "planner",
+    "plans",
+    "checklist",
+    "yaml",
+    "productivity",
+    "project management",
+    "git"
   ],
   "activationEvents": [
     "onStartupFinished"
