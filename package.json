@@ -10,6 +10,18 @@
   "categories": [
     "Other"
   ],
+  "keywords": [
+    "todo",
+    "tasks",
+    "task manager",
+    "planner",
+    "plans",
+    "checklist",
+    "yaml",
+    "productivity",
+    "project management",
+    "git"
+  ],
   "activationEvents": [
     "onStartupFinished"
   ],
